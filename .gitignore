@@ -1,0 +1,13 @@
+# local checks, screenshots and browser profiles
+.taste-skill/
+shots/
+tiles/
+# the 3D model of the owner stays private
+source/
+# kit folders this page never loads
+assets/photos/
+assets/objects/
+assets/scenes/
+assets/layout/img/
+.DS_Store
+Thumbs.db
